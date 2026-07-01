@@ -4,6 +4,20 @@ import Form from "./components/Form";
 function App() {
   return (
     <div className="app">
+      <div className="shape shape1"></div>
+<div className="shape shape2"></div>
+<div className="shape shape3"></div>
+<div className="shape shape4"></div>
+<div className="shape shape5"></div>
+
+<div className="ring ring1"></div>
+<div className="ring ring2"></div>
+
+<div className="triangle triangle1"></div>
+<div className="triangle triangle2"></div>
+
+<div className="dots dots1"></div>
+<div className="dots dots2"></div>
       <div className="hero">
         <p className="subtitle">LIVE PARTICIPATION</p>
 
@@ -54,7 +68,9 @@ function App() {
           <Form />
         </div>
       </div>
+
     </div>
+    
   );
 }
 
