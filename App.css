@@ -1,0 +1,208 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #f7f5f2;
+  --card: #ffffff;
+  --text: #111111;
+  --gray: #666666;
+  --border: #d8d8d8;
+  --accent: #7c3aed;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 70px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.subtitle {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 8px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 25px;
+}
+
+.description {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+  color: var(--gray);
+  line-height: 1.8;
+}
+
+/* ---------------- CARD ---------------- */
+
+.form-container {
+  width: 100%;
+  max-width: 950px;
+  background: var(--card);
+  border-radius: 25px;
+  padding: 60px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---------------- INFO ---------------- */
+
+.left-section {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.left-section h2 {
+  font-size: 38px;
+  margin-bottom: 30px;
+}
+
+.info {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+}
+
+.info p {
+  line-height: 1.8;
+  color: var(--gray);
+}
+
+.info strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--text);
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+/* ---------------- FORM ---------------- */
+
+.right-section {
+  width: 100%;
+  max-width: 650px;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gray);
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid var(--border);
+  background: transparent;
+  padding: 16px 0;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-bottom-color: var(--accent);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ---------------- BUTTON ---------------- */
+
+button {
+  width: 220px;
+  align-self: center;
+  padding: 16px;
+  border: none;
+  border-radius: 50px;
+  background: #111;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--accent);
+  transform: translateY(-3px);
+}
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .description {
+    font-size: 16px;
+    padding: 0 10px;
+  }
+
+  .form-container {
+    padding: 35px 25px;
+  }
+
+  .left-section h2 {
+    font-size: 30px;
+  }
+
+  .info {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
